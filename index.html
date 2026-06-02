@@ -1,0 +1,597 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Geleta Sisay Bacha, a Computer Science student specializing in C, C++, Python, Web Development, and Cryptography." />
+  <title>Geleta Sisay Bacha | CS Student & Aspiring Software Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Iconify for skill/social icons (CDN, no framework) -->
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" defer></script>
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">Geleta<span>.dev</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#journey"  class="nav-link">Journey</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark/Light toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon sun"><iconify-icon icon="ph:sun-bold"></iconify-icon></span>
+          <span class="theme-icon moon"><iconify-icon icon="ph:moon-bold"></iconify-icon></span>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+      </div>
+
+      <div class="hero-content reveal">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Geleta Sisay <span>Bacha</span></h1>
+        <p class="hero-title">Computer Science Student &nbsp;|&nbsp; Aspiring Software Engineer</p>
+
+        <div class="hero-typing-wrapper" aria-live="polite">
+          <span class="typing-prefix">I code in&nbsp;</span>
+          <span class="typing-text" id="typingText"></span>
+          <span class="typing-cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-intro">
+          Passionate about building reliable software and exploring the foundations
+          of modern cryptography â€” one commit at a time.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#" class="btn btn-primary" download>
+            <iconify-icon icon="ph:download-simple-bold"></iconify-icon>
+            Download CV
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            <iconify-icon icon="ph:code-bold"></iconify-icon>
+            View Projects
+          </a>
+        </div>
+
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image reveal reveal-left">
+            <div class="about-img-wrapper">
+              <!-- Decorative corner accents -->
+              <span class="img-corner img-corner--tl" aria-hidden="true"></span>
+              <span class="img-corner img-corner--br" aria-hidden="true"></span>
+
+              <!-- Rotating dashed ring -->
+              <div class="img-ring" aria-hidden="true"></div>
+
+              <!-- The actual photo -->
+              <div class="img-frame">
+                <img
+                  src="profile.jpg"
+                  alt="Geleta Sisay Bacha — CS Student"
+                  class="about-img-photo"
+                  loading="lazy"
+                />
+              </div>
+
+              <!-- Status badge -->
+              <div class="img-status-badge">
+                <span class="img-status-dot"></span>
+                Open to Internships
+              </div>
+
+              <!-- Floating skill chip -->
+              <div class="img-chip img-chip--top">
+                <iconify-icon icon="ph:lock-key-bold"></iconify-icon> Cryptography
+              </div>
+              <div class="img-chip img-chip--bottom">
+                <iconify-icon icon="simple-icons:cplusplus"></iconify-icon> C / C++
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal reveal-right">
+            <h3>Turning ideas into working software</h3>
+            <p>
+              I'm a 4th-year Bachelor of Computer Science student at
+              <strong>Haramaya University</strong>, with a deep passion for
+              low-level programming, algorithmic thinking, and applied cryptography.
+              My academic journey has equipped me with a strong foundation in
+              data structures, algorithms, and systems programming using C and C++.
+            </p>
+            <p>
+              I completed an internship at <strong>INSA (Information Network Security
+              Administration)</strong> in the Department of Cryptography, where I gained
+              hands-on experience with real-world cryptographic systems and security practices.
+            </p>
+            <p>
+              My long-term goal is to contribute to security-focused software systems
+              and grow into a well-rounded software engineer ready for the challenges
+              of the modern tech industry.
+            </p>
+
+            <ul class="about-highlights">
+              <li><iconify-icon icon="ph:check-circle-bold"></iconify-icon> Systems &amp; Low-level Programming</li>
+              <li><iconify-icon icon="ph:check-circle-bold"></iconify-icon> Cybersecurity &amp; Cryptography</li>
+              <li><iconify-icon icon="ph:check-circle-bold"></iconify-icon> Algorithms &amp; Problem Solving</li>
+              <li><iconify-icon icon="ph:check-circle-bold"></iconify-icon> Full-stack Web Development</li>
+            </ul>
+
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number" data-target="10">0</span><span>+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number" data-target="3">0</span><span>+</span>
+                <span class="stat-label">Years Learning</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number" data-target="5">0</span>
+                <span class="stat-label">Core Languages</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Skills</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">
+              <iconify-icon icon="simple-icons:c"></iconify-icon>
+            </div>
+            <h4 class="skill-name">C Programming</h4>
+            <p class="skill-desc">Memory management, pointers, file I/O, systems programming</p>
+            <div class="skill-bar-wrapper">
+              <div class="skill-bar" data-level="80">
+                <div class="skill-bar-fill"></div>
+              </div>
+              <span class="skill-level">Advanced</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon cplusplus">
+              <iconify-icon icon="simple-icons:cplusplus"></iconify-icon>
+            </div>
+            <h4 class="skill-name">C++ Programming</h4>
+            <p class="skill-desc">OOP, STL, templates, data structures implementation</p>
+            <div class="skill-bar-wrapper">
+              <div class="skill-bar" data-level="75">
+                <div class="skill-bar-fill"></div>
+              </div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon python">
+              <iconify-icon icon="simple-icons:python"></iconify-icon>
+            </div>
+            <h4 class="skill-name">Python</h4>
+            <p class="skill-desc">Scripting, automation, file handling, basic data analysis</p>
+            <div class="skill-bar-wrapper">
+              <div class="skill-bar" data-level="78">
+                <div class="skill-bar-fill"></div>
+              </div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon web">
+              <iconify-icon icon="ph:code-bold"></iconify-icon>
+            </div>
+            <h4 class="skill-name">HTML / CSS / JavaScript</h4>
+            <p class="skill-desc">Responsive design, DOM manipulation, modern CSS layouts</p>
+            <div class="skill-bar-wrapper">
+              <div class="skill-bar" data-level="72">
+                <div class="skill-bar-fill"></div>
+              </div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon dsa">
+              <iconify-icon icon="ph:graph-bold"></iconify-icon>
+            </div>
+            <h4 class="skill-name">Data Structures &amp; Algorithms</h4>
+            <p class="skill-desc">Arrays, linked lists, trees, sorting, searching fundamentals</p>
+            <div class="skill-bar-wrapper">
+              <div class="skill-bar" data-level="65">
+                <div class="skill-bar-fill"></div>
+              </div>
+              <span class="skill-level">Developing</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon crypto">
+              <iconify-icon icon="ph:lock-key-bold"></iconify-icon>
+            </div>
+            <h4 class="skill-name">Cryptography</h4>
+            <p class="skill-desc">Symmetric/asymmetric encryption, hashing, cipher fundamentals</p>
+            <div class="skill-bar-wrapper">
+              <div class="skill-bar" data-level="60">
+                <div class="skill-bar-fill"></div>
+              </div>
+              <span class="skill-level">Developing</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Tools row -->
+        <div class="tools-row reveal">
+          <h3 class="tools-title">Tools &amp; Environment</h3>
+          <div class="tools-list">
+            <span class="tool-badge"><iconify-icon icon="simple-icons:git"></iconify-icon> Git</span>
+            <span class="tool-badge"><iconify-icon icon="simple-icons:github"></iconify-icon> GitHub</span>
+            <span class="tool-badge"><iconify-icon icon="simple-icons:linux"></iconify-icon> Linux</span>
+            <span class="tool-badge"><iconify-icon icon="simple-icons:visualstudiocode"></iconify-icon> VS Code</span>
+            <span class="tool-badge"><iconify-icon icon="simple-icons:gnubash"></iconify-icon> Bash</span>
+            <span class="tool-badge"><iconify-icon icon="ph:terminal-bold"></iconify-icon> GCC / GDB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Projects</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-folder-icon">
+                <iconify-icon icon="ph:lock-key-bold"></iconify-icon>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub repository" class="project-link">
+                  <iconify-icon icon="simple-icons:github"></iconify-icon>
+                </a>
+                <a href="#" aria-label="Live demo" class="project-link">
+                  <iconify-icon icon="ph:arrow-square-out-bold"></iconify-icon>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Secure File Encryption System</h3>
+            <p class="project-desc">
+              A command-line tool that encrypts and decrypts files using AES-inspired
+              symmetric encryption. Implements key generation, padding, and secure
+              file I/O with error handling and integrity checking.
+            </p>
+            <ul class="project-tech">
+              <li>C</li><li>C++</li><li>OpenSSL</li><li>File I/O</li>
+            </ul>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-folder-icon python">
+                <iconify-icon icon="simple-icons:python"></iconify-icon>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub repository" class="project-link">
+                  <iconify-icon icon="simple-icons:github"></iconify-icon>
+                </a>
+                <a href="#" aria-label="Live demo" class="project-link">
+                  <iconify-icon icon="ph:arrow-square-out-bold"></iconify-icon>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Python Automation Toolkit</h3>
+            <p class="project-desc">
+              A collection of Python scripts for automating repetitive tasks â€”
+              bulk file renaming, directory cleanup, CSV data processing, and
+              scheduled system notifications using cross-platform libraries.
+            </p>
+            <ul class="project-tech">
+              <li>Python</li><li>OS Module</li><li>Pathlib</li><li>Subprocess</li>
+            </ul>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-folder-icon web">
+                <iconify-icon icon="ph:code-bold"></iconify-icon>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub repository" class="project-link">
+                  <iconify-icon icon="simple-icons:github"></iconify-icon>
+                </a>
+                <a href="#" aria-label="Live demo" class="project-link">
+                  <iconify-icon icon="ph:arrow-square-out-bold"></iconify-icon>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Responsive Portfolio Website</h3>
+            <p class="project-desc">
+              This portfolio itself â€” built from scratch with semantic HTML5, modern CSS
+              (custom properties, grid, flexbox), and vanilla JavaScript. Features
+              dark/light mode, scroll animations, and a typing effect.
+            </p>
+            <ul class="project-tech">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive</li>
+            </ul>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-folder-icon crypto">
+                <iconify-icon icon="ph:shield-checkered-bold"></iconify-icon>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="GitHub repository" class="project-link">
+                  <iconify-icon icon="simple-icons:github"></iconify-icon>
+                </a>
+                <a href="#" aria-label="Live demo" class="project-link">
+                  <iconify-icon icon="ph:arrow-square-out-bold"></iconify-icon>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Cryptography Simulator</h3>
+            <p class="project-desc">
+              An interactive browser-based tool that demonstrates classical and modern
+              ciphers â€” Caesar, Vigenere, and a conceptual AES walkthrough â€”
+              helping visualize encryption steps for educational purposes.
+            </p>
+            <ul class="project-tech">
+              <li>JavaScript</li><li>HTML5</li><li>Cryptography</li><li>DOM API</li>
+            </ul>
+          </article>
+
+        </div>
+
+        <div class="projects-more reveal">
+          <a href="https://github.com/gal4164" target="_blank" rel="noopener" class="btn btn-outline">
+            <iconify-icon icon="simple-icons:github"></iconify-icon>
+            View All on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== JOURNEY ===================== -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Journey</span>
+          <h2 class="section-title">Learning Journey</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2021 â€” Present</div>
+            <div class="timeline-content">
+              <h3>Bachelor of Computer Science</h3>
+              <p class="timeline-org">Haramaya University â€” Full-time Student (4 Years)</p>
+              <p>
+                Pursuing a four-year BSc in Computer Science at Haramaya University,
+                covering programming fundamentals, discrete mathematics, data structures,
+                operating systems, databases, computer networks, and software engineering
+                principles.
+              </p>
+              <ul class="timeline-tags">
+                <li>C / C++</li><li>Algorithms</li><li>OOP</li><li>Databases</li><li>Networks</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023</div>
+            <div class="timeline-content">
+              <h3>Self-Directed Web Development</h3>
+              <p class="timeline-org">Independent Learning</p>
+              <p>
+                Took a structured self-learning approach to front-end development,
+                working through HTML/CSS layout systems, JavaScript fundamentals,
+                and building small projects to reinforce each concept before moving on.
+              </p>
+              <ul class="timeline-tags">
+                <li>HTML5</li><li>CSS3</li><li>Vanilla JS</li><li>Responsive Design</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023 â€” 2024</div>
+            <div class="timeline-content">
+              <h3>Python &amp; Automation</h3>
+              <p class="timeline-org">Project-based Learning</p>
+              <p>
+                Developed practical Python skills through real automation projects â€”
+                file system management, CSV processing, and scheduled task runners.
+                Focused on writing clean, maintainable scripts rather than just
+                getting things to work.
+              </p>
+              <ul class="timeline-tags">
+                <li>Python</li><li>Scripting</li><li>Automation</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot active"></div>
+            <div class="timeline-date">2024 â€” Present</div>
+            <div class="timeline-content">
+              <span class="insa-badge"><iconify-icon icon="ph:briefcase-bold"></iconify-icon> Internship</span>
+              <h3>Cryptography Department</h3>
+              <p class="timeline-org">INSA â€” Information Network Security Administration</p>
+              <p>
+                Completed an internship at INSA within the Department of Cryptography,
+                gaining practical exposure to applied cryptographic systems, network
+                security protocols, and information security practices used in
+                national-level infrastructure. Worked alongside security professionals
+                on real-world encryption and data protection challenges.
+              </p>
+              <ul class="timeline-tags">
+                <li>Cryptography</li><li>Network Security</li><li>Encryption</li><li>INSA</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal reveal-left">
+            <h3>Let's work together</h3>
+            <p>
+              I'm currently open to internship opportunities and junior developer
+              roles. Whether you have a project in mind, a question about my work,
+              or just want to connect â€” my inbox is always open.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:geletasisay44@gmail.com" class="contact-link">
+                <span class="contact-link-icon"><iconify-icon icon="ph:envelope-bold"></iconify-icon></span>
+                <span>geletasisay44@gmail.com</span>
+              </a>
+              <a href="https://github.com/gal4164" target="_blank" rel="noopener" class="contact-link">
+                <span class="contact-link-icon"><iconify-icon icon="simple-icons:github"></iconify-icon></span>
+                <span>github.com/gal4164</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link">
+                <span class="contact-link-icon"><iconify-icon icon="simple-icons:linkedin"></iconify-icon></span>
+                <span>linkedin.com/in/geletasisay</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal reveal-right">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required />
+                <span class="form-error" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                <span class="form-error" id="messageError"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <iconify-icon icon="ph:paper-plane-tilt-bold"></iconify-icon>
+                Send Message
+              </button>
+              <div class="form-success" id="formSuccess" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-copy">
+          Designed &amp; built by <strong>Geleta Sisay Bacha</strong> &mdash; Computer Science Student
+        </p>
+        <div class="footer-social">
+          <a href="https://github.com/gal4164" target="_blank" rel="noopener" aria-label="GitHub">
+            <iconify-icon icon="simple-icons:github"></iconify-icon>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <iconify-icon icon="simple-icons:linkedin"></iconify-icon>
+          </a>
+          <a href="mailto:geletasisay44@gmail.com" aria-label="Email">
+            <iconify-icon icon="ph:envelope-bold"></iconify-icon>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <iconify-icon icon="ph:arrow-up-bold"></iconify-icon>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
